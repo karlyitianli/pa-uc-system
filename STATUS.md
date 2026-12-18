@@ -36,3 +36,10 @@ Target app: 17 routes.
 
 Deploy notes: static export must ship a .nojekyll file on gh-pages or GitHub's Jekyll step hides _next/ assets (404 CSS/JS, unstyled pages). Worktree deploy: copy out/* then touch .nojekyll before committing.
 - Demo credentials: demo / test (was demo / uncomplicate)
+
+## GA4 analytics tag (Dec 18, ~3:15pm)
+
+Added the Google tag (gtag.js) snippet for G-V860QR9DCR via next/script in
+app/layout.tsx (afterInteractive), matching the rest of karls.design, so
+visits to karls.design/pa-uc-system count in the same GA4 property and show
+in Reports > Realtime. Static export on gh-pages redeployed after the change.
